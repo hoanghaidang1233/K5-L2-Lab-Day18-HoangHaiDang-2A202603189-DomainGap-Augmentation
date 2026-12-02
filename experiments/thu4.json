@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu3, dán thêm người và ô tô cắt từ simulator vào bản sao ảnh thật (nâng cao) vì person là lớp yếu nhất.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "paste_person": 3, "paste_car": 2, "apply_to": "real"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
